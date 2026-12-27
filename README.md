@@ -1,6 +1,6 @@
 # IP Menubar
 
-اپ نیتیو macOS برای نوار وضعیت: IP عمومی و کشور را کنار نشانگر VPN نشان می‌دهد.
+Native macOS menu bar app that shows your public IP and country next to the VPN indicator.
 
 Menu bar text looks like `🇳🇱 NL  185.199.108.153 = GH  18ms`. After a speed test it can also include `↓82M ↑12M`.
 
