@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "refreshSeconds": 60,
+  "showFlag": true,
+  "showCountryCode": true,
+  "showIP": true,
+  "showGitHub": true,
+  "showPing": true,
+  "showSpeed": true,
+  "speedTestSeconds": 0
+}
